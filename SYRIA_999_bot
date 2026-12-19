@@ -2,7 +2,7 @@ import os
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import ApplicationBuilder, CommandHandler, CallbackQueryHandler, MessageHandler, ContextTypes, filters
 
-TOKEN = os.getenv("9251888901:AAHjwkCboEBH15uFCybZYuxVmvBfDpktWQs")
+TOKEN = os.getenv("9143477130:AAEHk-c0MavUeDW5zdC_4Wmjvd-MvOMoPMQ")
 ADMIN = "@Aliblbe"
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
